@@ -1,4 +1,4 @@
-# Project Overview 
+## Project Overview 
 We have reached the consensus the final product of our project will be a
 single-page application (SPA) that allows the user to search for the
 bibliographic information on major computer science publications.
@@ -19,7 +19,7 @@ The project in general will be divided into two associative sections:
     3. Generates html segments (to tackle with performance issue in front-end). 
     4. Sends the result to the front-end. 
  
-# Software Features
+## Software Features
 The native users of our application will be able to sign up an account, log in
 and access to the stored information. For example:
 
@@ -43,7 +43,7 @@ database back to the front-end afterwards.
 
 The database we use are provided by the course instructor on Oracle CISE.
 
-# Example Queries
+## Example Queries
 1. Find the author Joe Smith’s publications (journals, books, papers) from 2001 to 2007.
 2. Find all monographs cited the paper _Water Surface Stimulation_.
 3. Find all the coauthor that has collaborated with John Doe.
@@ -52,7 +52,7 @@ The database we use are provided by the course instructor on Oracle CISE.
 6. Show paper popularity trends, based on the frequency of citation every year.
 7. Find the author who published the largest number of publications from 2001 to 2010.
 
-# Potential Challenge
+## Potential Challenge
 1. Space limitation: we have ~2.1 GB data in total that needed to be parsed from
    the DBLP to have a complete database, meaning complete tables that can
    successfully interact with each other by instructions.
@@ -61,7 +61,7 @@ The database we use are provided by the course instructor on Oracle CISE.
    of an entity. We must thoroughly plan out our design to avoid redundant and
    unnecessary processes.
 
-# Division of Labour
+## Division of Labour
 There are four tasks, two derived from front-end and two from back-end implementation.
 
 * Front-end tasks: 
