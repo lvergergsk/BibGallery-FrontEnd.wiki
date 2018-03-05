@@ -1,4 +1,7 @@
 ## Project Overview 
+
+[PDF Version](https://github.com/lvergergsk/DBMS-Front-End/files/1672228/Group.03.Deliverable.1.pdf)
+
 We have reached the consensus the final product of our project will be a
 single-page application (SPA) that allows the user to search for the
 bibliographic information on major computer science publications.
