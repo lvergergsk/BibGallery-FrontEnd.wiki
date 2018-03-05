@@ -1,3 +1,4 @@
+[Home](https://github.com/lvergergsk/BibGallery-FrontEnd/wiki)
 - [Introduction](https://github.com/lvergergsk/BibGallery-FrontEnd/wiki/Introduction-to-BibGallery)
 - Deliverables
   - [Deliverable 1](https://github.com/lvergergsk/BibGallery-FrontEnd/wiki/Deliverable-1)
