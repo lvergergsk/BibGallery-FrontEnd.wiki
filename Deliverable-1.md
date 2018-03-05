@@ -67,14 +67,14 @@ There are four tasks, two derived from front-end and two from back-end implement
 * Front-end tasks: 
     1. User login and info storage & user access to data  
       **Assigned member:** @yichenliang  
-      **Support member:** @lvergergsk
+      **Support member:** @lvergergsk  
     2. Display of user request on the single-page web application and filtering  
-      **Assigned member:** @mlu1167
-      **Support member:** @yichenliang
+      **Assigned member:** @mlu1167  
+      **Support member:** @yichenliang  
 * Back-end tasks:
     3. Server DevOps & Database communication  
-      **Assigned member:** @lvergergsk 
-      **Support member:** @kenkangxgwe
+      **Assigned member:** @lvergergsk  
+      **Support member:** @kenkangxgwe  
     4. Potential requirements & API design  
-      **Assigned member:** @kenkangxgwe
-      **Support member:** @mlu1167
+      **Assigned member:** @kenkangxgwe  
+      **Support member:** @mlu1167  
