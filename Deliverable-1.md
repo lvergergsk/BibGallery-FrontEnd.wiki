@@ -71,7 +71,7 @@ There are four tasks, two derived from front-end and two from back-end implement
     2. Display of user request on the single-page web application and filtering  
       **Assigned member:** @mlu1167  
       **Support member:** @yichenliang  
-* Back-end tasks:
+* Back-end tasks:  
     3. Server DevOps & Database communication  
       **Assigned member:** @lvergergsk  
       **Support member:** @kenkangxgwe  
