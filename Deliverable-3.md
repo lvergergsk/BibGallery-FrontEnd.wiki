@@ -20,7 +20,7 @@ distincted by "type" attribute.
 
 The result ER Diagram is shown below:
 
-![Transformed ER Diagram](ERDiagram(GAI 4th).pdf)
+![Transformed ER Diagram](https://user-images.githubusercontent.com/8650023/36958330-8917d05c-2000-11e8-83a4-f4685756c348.png)
 
 # Relation Schema
 We write our relation schema according to the transformed ER Diagram. (See the
