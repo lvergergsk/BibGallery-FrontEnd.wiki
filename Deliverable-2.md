@@ -1,6 +1,6 @@
-# Conceptual Database Design
+## Conceptual Database Design
 
-## Original Dataset
+### Original Dataset
 
 ![The original structure of `dblp.xml` file](https://user-images.githubusercontent.com/8650023/36652904-c8fe7ac6-1a7f-11e8-9965-ab8fc15976cf.png)
 
@@ -26,7 +26,7 @@ find all articles collected in the same **journal** more conveniently.
 
 
 
-## Data Reorganization
+### Data Reorganization
 Following the same method presented above, the conceptual design of our database
 finally has eight native entities and seven relationships among the entities.
 We list several detailed descriptions of how we generalize and abstract these entities of
@@ -57,12 +57,12 @@ discard them for storage economy.)
 
 ![Entity-relation diagram after the adaption](https://user-images.githubusercontent.com/8650023/36652906-cbdfc510-1a7f-11e8-8e68-3ac389e2633f.png)
 
-# User Interface Design
+## User Interface Design
 
-## Page Connection
+### Page Connection
 ![UI prototype diagram of our front-end](https://user-images.githubusercontent.com/24945742/36635440-c760e76a-1982-11e8-8f5b-dfc6e3faa4f4.png)
 
-## Feature & Usage:
+### Feature & Usage:
 - Enter a keyword in the search bar, to find all author and paper related to the
   keyword.
 - Enter starting year and end year to limit the period of search result (Refer
@@ -89,14 +89,14 @@ discard them for storage economy.)
   the element found is a book, ISBN number may be included, but the chart may be
   excluded since citation data is not available for books.
 
-## Potential Challenge
+### Potential Challenge
 - The amount of result could be huge, therefore it is necessary to receive
   partial result.
 - The amount of author could be huge, therefore it may not be a good idea to
   display list of authors. A possible alternative could be let user type the
   author name they wish to include or exclude.
 
-## Component dependency:
+### Component dependency:
 - Header
   - Search-bar
     - Query manager
