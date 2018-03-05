@@ -1,3 +1,5 @@
+[PDF Version](https://github.com/lvergergsk/BibGallery-FrontEnd/files/1757214/deliverable2.pdf)
+
 ## Conceptual Database Design
 
 ### Original Dataset
